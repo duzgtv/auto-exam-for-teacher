@@ -1,0 +1,7 @@
+{
+  "name": "AutoGrade AI",
+  "description": "An intelligent exam grading application powered by Gemini 2.5 Flash. Upload photos of answer sheets and automatically grade them against your answer key.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
